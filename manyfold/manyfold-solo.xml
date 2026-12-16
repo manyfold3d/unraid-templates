@@ -108,9 +108,6 @@ Just a few bugfixes for collection editing, form style, and API uploads.
 ### v0.139.1 (2026-05-07)
 A small bugfix release, mainly to fix an error that happened during datapackage tag parsing.
 
-### v0.139.0 (2026-05-06)
-Back onto organisation tools for this release, with some long-requested additions. Collections can now have a cover image, or alternatively you can manually set the preview model used! You can also now add models to more than one collection, and have multiple collections in path templates.
-
   </Changes>
   <DonateText>Donations</DonateText>
   <DonateLink>https://opencollective.com/manyfold</DonateLink>
