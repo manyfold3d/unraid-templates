@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Manyfold (official, standalone)</Name>
-  <Version>v0.154.4</Version>
+  <Version>v0.155.0</Version>
   <Repository>manyfold3d/manyfold-solo:latest</Repository>
   <Registry>https://hub.docker.com/repository/docker/manyfold3d/manyfold-solo</Registry>
   <Network>bridge</Network>
@@ -19,8 +19,11 @@
   <Icon>https://manyfold.app/images/roundel.svg</Icon>
   <ExtraParams />
   <PostArgs />
-  <Date>2026-11-24</Date>
+  <Date>2026-12-16</Date>
   <Changes>
+### v0.155.0 (2026-12-16)
+Now you can see what's changed in Manyfold from right inside the app! Release notes are shown in the settings area, and also admins will get a one-off popup when the server is upgraded! If you don't find it useful though, you can turn it off in appearance settings. There's also a collection of bugfixes, particularly around model uploading.
+
 ### v0.154.4 (2026-11-24)
 This release includes a number of fixes for communication between federated instances which affected a couple of recent releases.
 
