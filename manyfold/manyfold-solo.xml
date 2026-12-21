@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Manyfold (official, standalone)</Name>
-  <Version>v0.155.0</Version>
+  <Version>v0.156.0</Version>
   <Repository>manyfold3d/manyfold-solo:latest</Repository>
   <Registry>https://hub.docker.com/repository/docker/manyfold3d/manyfold-solo</Registry>
   <Network>bridge</Network>
@@ -19,8 +19,11 @@
   <Icon>https://manyfold.app/images/roundel.svg</Icon>
   <ExtraParams />
   <PostArgs />
-  <Date>2026-12-16</Date>
+  <Date>2026-12-20</Date>
   <Changes>
+### v0.156.0 (2026-12-20)
+Thanks to our NGI Zero funding, we've recently had an accessibility review performed, and this release is all about fixing the problems that came up! There are usability and accessibility improvements and bugfixes across the whole application, most noticeably around better card layouts, keyboard navigation, colour contrast, page titles and many more.
+
 ### v0.155.0 (2026-12-16)
 Now you can see what's changed in Manyfold from right inside the app! Release notes are shown in the settings area, and also admins will get a one-off popup when the server is upgraded! If you don't find it useful though, you can turn it off in appearance settings. There's also a collection of bugfixes, particularly around model uploading.
 
@@ -107,9 +110,6 @@ Another bundle of bugfixes, both around collection relationships and a number of
 
 ### v0.139.2 (2026-05-08)
 Just a few bugfixes for collection editing, form style, and API uploads.
-
-### v0.139.1 (2026-05-07)
-A small bugfix release, mainly to fix an error that happened during datapackage tag parsing.
 
   </Changes>
   <DonateText>Donations</DonateText>
